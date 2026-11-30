@@ -7,6 +7,7 @@ public class Funcionario {
     private String CPF;
     private double salario;
     private String cargo;
+    private double bonus;
 
     public Funcionario(String nome, String CPF, double salario, String cargo) {
         this.nome = nome;

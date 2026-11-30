@@ -24,8 +24,17 @@ public class FuncionarioService {
     }
 
     public static void custoTotalFolha(){
-
+        if (funcionarios.isEmpty()){
+            System.out.printf("Nenhum funcionário cadastrado%n");
+            return;
+        }
+        double total = 0;
+        for (Funcionario f: funcionarios){
+            total += f.getSalario();
+        }
+        System.out.printf("**************************************%n");
+        System.out.printf("Custo Folha total sem bonus R$ %.2f%n", total);
+        System.out.printf("**************************************%n");
     }
-
 
 }

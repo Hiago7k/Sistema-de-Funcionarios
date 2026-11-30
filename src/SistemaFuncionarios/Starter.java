@@ -27,6 +27,7 @@ public class Starter {
                     break;
                 case 4:
                     // custo total da folha
+                    FuncionarioService.custoTotalFolha();
                     break;
                 case 5:
                     // gerar relatório
@@ -92,7 +93,10 @@ public class Starter {
             // dev
             System.out.printf("Informe a linguagem principal%n");
             String linguagem = teclado.nextLine();
-            funcionario = new Desenvolvedor(nome, CPF, salario, linguagem, "Desenvolvedor");
+
+            System.out.printf("Informe a senioridade%n");
+            String senioridade = teclado.nextLine();
+            funcionario = new Desenvolvedor(nome, CPF, salario, linguagem, "Desenvolvedor", senioridade);
 
         } else if (cargo == 2) {
             // analista
