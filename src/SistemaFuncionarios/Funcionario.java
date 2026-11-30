@@ -12,7 +12,7 @@ public class Funcionario {
         this.nome = nome;
         this.CPF = CPF;
         this.salario = salario;
-        this.id = ++incremento;
+        this.id = incremento++;
         this.cargo = cargo;
     }
 

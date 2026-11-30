@@ -6,6 +6,9 @@ public class Starter {
     private int opcao = -1;
     final private Scanner teclado = new Scanner(System.in);
 
+    private Funcionario funcionario = new Funcionario(null, null, 0, "Colaborador");
+
+
     public void initializer() {
 
         do {
@@ -84,7 +87,6 @@ public class Starter {
         int cargo = teclado.nextInt();
         teclado.nextLine();
 
-        Funcionario funcionario = new Funcionario(null, null, 0, "Colaborador");
 
         if (cargo == 1) {
             // dev

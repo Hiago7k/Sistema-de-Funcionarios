@@ -23,5 +23,9 @@ public class FuncionarioService {
 
     }
 
+    public static void custoTotalFolha(){
+
+    }
+
 
 }
