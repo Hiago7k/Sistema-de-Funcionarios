@@ -8,4 +8,6 @@ public class Analista extends Funcionario {
         super(nome, CPF, salario, cargo);
         this.especialidade = especialidade;
     }
+
+    // override to string aqui
 }

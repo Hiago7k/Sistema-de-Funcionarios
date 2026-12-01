@@ -38,6 +38,14 @@ public class Funcionario {
         return salario;
     }
 
+    public double getBonus() {
+        return bonus;
+    }
+
+    public void setBonus(double bonus) {
+        this.bonus = bonus;
+    }
+
     @Override
     public String toString() {
         return String.format("ID: %d - %s - CPF %s - Cargo %s - Salário R$ %.2f%n",
