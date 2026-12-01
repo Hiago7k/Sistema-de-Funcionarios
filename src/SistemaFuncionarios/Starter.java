@@ -118,7 +118,6 @@ public class Starter {
             return;
         }
 
-
         FuncionarioService.cadastrarFuncionario(funcionario);
     }
 

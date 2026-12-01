@@ -29,11 +29,16 @@ public class FuncionarioService {
             return;
         }
         double total = 0;
+        double totalBonus  = 0;
         for (Funcionario f: funcionarios){
             total += f.getSalario();
+            totalBonus += f.getBonus();
         }
+
+        double totalComBonus = total + totalBonus;
         System.out.printf("**************************************%n");
         System.out.printf("Custo Folha total sem bonus R$ %.2f%n", total);
+        System.out.printf("Custo Folha total com bonus R$ %.2f%n",totalComBonus );
         System.out.printf("**************************************%n");
     }
 

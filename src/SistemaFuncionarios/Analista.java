@@ -7,6 +7,7 @@ public class Analista extends Funcionario implements Bonus {
     public Analista(String nome, String CPF, double salario, String especialidade, String cargo) {
         super(nome, CPF, salario, cargo);
         this.especialidade = especialidade;
+        this.calcularBonus();
     }
 
 

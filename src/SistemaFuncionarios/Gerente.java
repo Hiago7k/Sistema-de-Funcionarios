@@ -7,6 +7,7 @@ public class Gerente extends Funcionario implements Bonus{
     public Gerente(String nome, String CPF, double salario, int funcionariosSupervisionados, String cargo) {
         super(nome, CPF, salario, cargo);
         this.funcionariosSupervisionados = funcionariosSupervisionados;
+        this.calcularBonus();
     }
 
     public int getFuncionariosSupervisionados() {

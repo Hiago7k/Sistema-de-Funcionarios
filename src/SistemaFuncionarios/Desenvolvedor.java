@@ -8,6 +8,7 @@ public class Desenvolvedor extends Funcionario implements Bonus {
         super(nome, CPF, salario, cargo);
         this.linguagem = linguagem;
         this.senioridade = senioridade;
+        this.calcularBonus();
     }
 
     public String getSenioridade() {
@@ -38,7 +39,7 @@ public class Desenvolvedor extends Funcionario implements Bonus {
 
     @Override
     public String toString() {
-        return super.toString() + String.format(" Linguagem %s | Senerioridade %s | Bonus R$ %.2%n",
+        return super.toString() + String.format(" Linguagem %s | Senerioridade %s | Bonus R$ %.2f%n",
                 this.getLinguagem(),
                 this.getSenioridade(),
                 this.getBonus()
